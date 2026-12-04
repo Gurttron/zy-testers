@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zy apps - testers</title>
+<style>
+  :root { color-scheme: dark; --bg:#16181d; --panel:#22252c; --edge:#3a3f4a; --text:#f2f4f8; --muted:#a5abb8; --accent:#3b82f6; --ok:#22c55e; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.55 "Segoe UI", system-ui, -apple-system, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+  h1 { font-size: 30px; margin: 0 0 4px; letter-spacing: -0.01em; }
+  h2 { font-size: 19px; margin: 34px 0 10px; }
+  .tag { display:inline-block; font-size:13px; padding:2px 10px; border:1px solid var(--edge); border-radius:999px; color:var(--muted); margin-left:6px; vertical-align: middle; }
+  .sub { color: var(--muted); margin: 0 0 26px; }
+  .card { background: var(--panel); border: 1px solid var(--edge); border-radius: 12px; padding: 22px; }
+  .big { display:inline-block; background: var(--accent); color:#fff; text-decoration:none; font-weight:600; font-size:18px;
+          padding: 14px 26px; border-radius: 10px; }
+  .big:hover { filter: brightness(1.1); }
+  ol { padding-left: 22px; margin: 16px 0 0; }
+  li { margin: 6px 0; }
+  table { width:100%; border-collapse: collapse; }
+  td { padding: 10px 0; border-top: 1px solid var(--edge); }
+  td.v { color: var(--muted); text-align: right; white-space: nowrap; }
+  a { color: #7fb0ff; }
+  .note { color: var(--muted); font-size: 14px; }
+  code { background:#2b2f37; padding: 1px 6px; border-radius: 5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>Zy apps <span class="tag">Early Access</span></h1>
+  <p class="sub">Tabzy, Restorzy and Helpzy for Windows. Thank you for testing! Updated 2026-12-04 4:05 AM CT.</p>
+
+  <div class="card">
+    <a class="big" href="latest/Testzy.zip">Download Testzy</a>
+    <ol>
+      <li>Unzip <code>Testzy.zip</code> and double-click <code>Testzy.exe</code>.</li>
+      <li>If Windows shows a blue warning, click <b>More info</b>, then <b>Run anyway</b>. The apps are new, so Windows does not know them yet.</li>
+      <li>Testzy installs the newest versions of the three apps for you and walks you through every feature, one small step at a time. It takes about 20 minutes.</li>
+      <li>Stuck? Press <b>I'm stuck</b> in Testzy. Please don't message Alex with questions during the test.</li>
+      <li>At the end, press <b>Send my results</b>. It saves a file on your Desktop: send that file to Alex on Discord.</li>
+    </ol>
+    <p class="note">You only need this one download. Every time you start Testzy it gets the newest versions of the apps by itself.</p>
+  </div>
+
+  <h2>Newest versions</h2>
+  <table>
+    <tr><td>Tabzy: tabs for any Windows program</td><td class="v">v4.21.0</td></tr>
+    <tr><td>Restorzy: puts your windows back where they belong</td><td class="v">v7.5.0</td></tr>
+    <tr><td>Helpzy: send a support message from the Zy apps</td><td class="v">v0.6.0</td></tr>
+    <tr><td>Testzy: the testers' guide</td><td class="v">v0.9.0</td></tr>
+  </table>
+
+  <h2>What changed</h2>
+  <p>First round on this page. Tabzy: drag a file over a tab and hold it, and that tab comes forward; a small ▾ on the front tab opens a new window of that program right there; smaller previews; Copy report to clipboard is also in the … menu. Helpzy: Send really sends once support is set up, and problem reports can be turned on. Testzy now gets the newest apps by itself.</p>
+
+  <h2>Just the apps</h2>
+  <p class="note">If you only want to install one of them, without the test:</p>
+  <table>
+    <tr><td><a href="latest/Tabzy-Setup-x64.exe">Tabzy setup</a></td><td class="v">6.6 MB</td></tr>
+    <tr><td><a href="latest/Restorzy-Setup.exe">Restorzy setup</a></td><td class="v">3.2 MB</td></tr>
+    <tr><td><a href="latest/Helpzy-Setup-x64.exe">Helpzy setup</a></td><td class="v">8.3 MB</td></tr>
+  </table>
+  <p class="note">For 64-bit Windows 10 and 11 on Intel or AMD processors. Every file is checked against the fingerprint in
+  <a href="latest/versions.json">versions.json</a> before Testzy runs it.</p>
+</main>
+</body>
+</html>
