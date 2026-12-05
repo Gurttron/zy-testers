@@ -1,9 +1,9 @@
 {
- "published": "2026-12-04 11:10 AM CT",
- "testzy": "v0.10.0",
+ "published": "2026-12-05 9:19 AM CT",
+ "testzy": "v0.10.1",
  "tabzy": "v4.23.1",
  "restorzy": "v7.5.0",
- "helpzy": "v0.6.0",
+ "helpzy": "v0.7.0",
  "files": {
   "Tabzy": {
    "name": "Tabzy-Setup-x64.exe",
@@ -17,7 +17,7 @@
   },
   "Helpzy": {
    "name": "Helpzy-Setup-x64.exe",
-   "sha256": "2cad71381fee2178d1d3a95b7bfe329abadd5da835c6bc526cbf8d9b2f2ad694",
+   "sha256": "4927384047e784af476d4e8e343d8b2f9ef66161581fe079a04c0c6722dea24e",
    "size": 8343040
   }
  }
