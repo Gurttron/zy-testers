@@ -1,6 +1,6 @@
 {
  "published": "2026-12-07 10:10 AM CT",
- "testzy": "v0.13.1",
+ "testzy": "v0.14.0",
  "tabzy": "v4.26.0",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
@@ -61,6 +61,11 @@
      "size": 61560420
     }
    ]
+  },
+  "Removezy": {
+   "name": "Removezy.zip",
+   "sha256": "abff768f8e12f70a8a4f5aa79cb735610e28420b0031f9fdb3160ac8c1b172f8",
+   "size": 46214656
   }
  },
  "grabzy": "v2.2.0",
@@ -68,5 +73,6 @@
  "calmzy": "v4.1.0",
  "devizy": "v1.3.0",
  "timezy": "v1.3.1",
- "userzy": "v0.3.0"
+ "userzy": "v0.3.0",
+ "removezy": "v1.4.0"
 }
