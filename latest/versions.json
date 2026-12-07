@@ -1,6 +1,6 @@
 {
- "published": "2026-12-06 10:02 PM CT",
- "testzy": "v0.12.2",
+ "published": "2026-12-07 12:58 AM CT",
+ "testzy": "v0.12.3",
  "tabzy": "v4.26.0",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
@@ -29,8 +29,14 @@
    "name": "Loadzy.zip",
    "sha256": "b745cc8dc9e1d62f6529daf7d94c278cb22b4ede421955fe11c885c5b52fbc79",
    "size": 558682
+  },
+  "Calmzy": {
+   "name": "Calmzy.zip",
+   "sha256": "4296a5818fdef596d9f85dcb03a4f1b3c7b560fb1a2afe4ebccc2cc6dae9bada",
+   "size": 111290
   }
  },
  "grabzy": "v2.2.0",
- "loadzy": "v0.3.3"
+ "loadzy": "v0.3.3",
+ "calmzy": "v4.1.0"
 }
