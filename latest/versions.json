@@ -1,6 +1,6 @@
 {
- "published": "2026-12-07 4:10 AM CT",
- "testzy": "v0.12.4",
+ "published": "2026-12-07 7:50 AM CT",
+ "testzy": "v0.12.5",
  "tabzy": "v4.26.0",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
@@ -44,11 +44,29 @@
    "name": "Timezy.zip",
    "sha256": "d591b91f529838435f73b96e3feb51437400cf7a495a784b4bb20b680f858af9",
    "size": 104039309
+  },
+  "Userzy": {
+   "name": "Userzy-Setup-0.3.0-x64.exe",
+   "sha256": "191909db22732c78b78b6a488c59712e0e30714af476416fe9d0766198998324",
+   "size": 123120839,
+   "parts": [
+    {
+     "name": "Userzy-Setup-x64.1.bin",
+     "sha256": "c4211cc523a571a12d93de6933c39ae85a814cd4fabdd36027263faa7d03ee31",
+     "size": 61560419
+    },
+    {
+     "name": "Userzy-Setup-x64.2.bin",
+     "sha256": "255e055026310b020a8fd5b32178400aec4b0c12eee5342828f327529b238d42",
+     "size": 61560420
+    }
+   ]
   }
  },
  "grabzy": "v2.2.0",
  "loadzy": "v0.3.3",
  "calmzy": "v4.1.0",
  "devizy": "v1.3.0",
- "timezy": "v1.3.1"
+ "timezy": "v1.3.1",
+ "userzy": "v0.3.0"
 }
