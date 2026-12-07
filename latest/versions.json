@@ -1,5 +1,5 @@
 {
- "published": "2026-12-07 7:50 AM CT",
+ "published": "2026-12-07 8:20 AM CT",
  "testzy": "v0.12.5",
  "tabzy": "v4.26.0",
  "restorzy": "v7.5.0",
@@ -22,8 +22,8 @@
   },
   "Grabzy": {
    "name": "Grabzy.zip",
-   "sha256": "4e766273d2b9b2795751f3c6f0a46b52e695cde9a1b1a7b14208c164c522bd14",
-   "size": 71555635
+   "sha256": "1dd35eebcadf54bcd8ea3ddb05bc3044e556907a3094aae6f99a8a06208be4f1",
+   "size": 69471555
   },
   "Loadzy": {
    "name": "Loadzy.zip",
