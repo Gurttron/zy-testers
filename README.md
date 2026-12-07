@@ -1,6 +1,6 @@
 # Zy apps for testers (Early Access)
 
-Tabzy, Restorzy and Helpzy for Windows. Updated 2026-12-06 12:13 PM CT.
+Tabzy, Restorzy and Helpzy for Windows. Updated 2026-12-06 7:46 PM CT.
 
 **[Download Testzy](latest/Testzy.zip)** (click it, then "Download raw file" on the right), unzip it, and run `Testzy.exe`.
 If Windows shows a blue warning, click **More info**, then **Run anyway**. Testzy installs the newest versions of the
@@ -12,8 +12,9 @@ on Discord. Stuck? Press **I'm stuck** in Testzy.
 | Tabzy: tabs for any Windows program | v4.26.0 |
 | Restorzy: puts your windows back where they belong | v7.5.0 |
 | Helpzy: send a support message from the Zy apps | v0.7.0 |
-| Testzy: the testers' guide | v0.11.0 |
+| Grabzy: screenshots (optional, no setup) | v2.2.0 |
+| Testzy: the testers' guide | v0.12.0 |
 
-**What changed:** Tabzy v4.26.0: a new window of a program that is already open joins its group (asked once per program)
+**What changed:** Testzy v0.12.0: Grabzy (optional) can be ticked in the picker; Testzy downloads, unpacks and starts it by itself. Tabzy v4.26.0: a new window of a program that is already open joins its group (asked once per program)
 
 This repo holds only the finished downloads for testers, never the source code.
