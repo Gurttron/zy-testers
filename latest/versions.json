@@ -1,6 +1,6 @@
 {
- "published": "2026-12-07 12:58 AM CT",
- "testzy": "v0.12.3",
+ "published": "2026-12-07 4:10 AM CT",
+ "testzy": "v0.12.4",
  "tabzy": "v4.26.0",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
@@ -34,9 +34,21 @@
    "name": "Calmzy.zip",
    "sha256": "4296a5818fdef596d9f85dcb03a4f1b3c7b560fb1a2afe4ebccc2cc6dae9bada",
    "size": 111290
+  },
+  "Devizy": {
+   "name": "Devizy.zip",
+   "sha256": "44282cb9524783bef2067d2f165ff3c6958753b0e6928b780423b89c0b763829",
+   "size": 295597
+  },
+  "Timezy": {
+   "name": "Timezy.zip",
+   "sha256": "d591b91f529838435f73b96e3feb51437400cf7a495a784b4bb20b680f858af9",
+   "size": 104039309
   }
  },
  "grabzy": "v2.2.0",
  "loadzy": "v0.3.3",
- "calmzy": "v4.1.0"
+ "calmzy": "v4.1.0",
+ "devizy": "v1.3.0",
+ "timezy": "v1.3.1"
 }

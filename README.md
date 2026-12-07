@@ -15,8 +15,10 @@ on Discord. Stuck? Press **I'm stuck** in Testzy.
 | Grabzy: screenshots (optional, no setup) | v2.2.0 |
 | Loadzy: helps you save downloads (optional, no setup) | v0.3.3 |
 | Calmzy: voice-strain coach, a Chrome add-on (optional) | v4.1.0 |
-| Testzy: the testers' guide | v0.12.3 |
+| Devizy: a Device Manager replacement (optional, starts in Demo Mode) | v1.3.0 |
+| Timezy: schedule reminders in the tray (optional, no setup) | v1.3.1 |
+| Testzy: the testers' guide | v0.12.4 |
 
-**What changed:** Calmzy v4.1.0 (optional, a Chrome add-on; Testzy unpacks it and opens its folder, you load it in Chrome) is in the picker too, and so is Loadzy v0.3.3 (optional). Testzy v0.12.3: Grabzy (optional) can be ticked in the picker; Testzy downloads, unpacks and starts it by itself. Tabzy v4.26.0: a new window of a program that is already open joins its group (asked once per program)
+**What changed:** Devizy v1.3.0 and Timezy v1.3.1 (both optional) are in the picker too. Calmzy v4.1.0 (optional, a Chrome add-on; Testzy unpacks it and opens its folder, you load it in Chrome) is in the picker too, and so is Loadzy v0.3.3 (optional). Testzy v0.12.4: Grabzy (optional) can be ticked in the picker; Testzy downloads, unpacks and starts it by itself. Tabzy v4.26.0: a new window of a program that is already open joins its group (asked once per program)
 
 This repo holds only the finished downloads for testers, never the source code.
