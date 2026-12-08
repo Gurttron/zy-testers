@@ -1,14 +1,14 @@
 {
- "published": "2026-12-07 10:10 AM CT",
- "testzy": "v0.17.0",
- "tabzy": "v4.26.0",
+ "published": "2026-12-08 5:48 PM CT",
+ "testzy": "v0.11.0",
+ "tabzy": "v4.26.1",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
  "files": {
   "Tabzy": {
    "name": "Tabzy-Setup-x64.exe",
-   "sha256": "cdfb3b35a3222198c6b72beedc9f45430965ed916ab6215e72bf97546ddf8a6c",
-   "size": 6700032
+   "sha256": "14389dae53122fc5b90f851024428ae50fb6b9370d0ae5542c1a5e46aa2040b8",
+   "size": 6701568
   },
   "Restorzy": {
    "name": "Restorzy-Setup.exe",
@@ -19,60 +19,6 @@
    "name": "Helpzy-Setup-x64.exe",
    "sha256": "4927384047e784af476d4e8e343d8b2f9ef66161581fe079a04c0c6722dea24e",
    "size": 8343040
-  },
-  "Grabzy": {
-   "name": "Grabzy.zip",
-   "sha256": "1dd35eebcadf54bcd8ea3ddb05bc3044e556907a3094aae6f99a8a06208be4f1",
-   "size": 69471555
-  },
-  "Loadzy": {
-   "name": "Loadzy.zip",
-   "sha256": "b745cc8dc9e1d62f6529daf7d94c278cb22b4ede421955fe11c885c5b52fbc79",
-   "size": 558682
-  },
-  "Calmzy": {
-   "name": "Calmzy.zip",
-   "sha256": "4296a5818fdef596d9f85dcb03a4f1b3c7b560fb1a2afe4ebccc2cc6dae9bada",
-   "size": 111290
-  },
-  "Devizy": {
-   "name": "Devizy.zip",
-   "sha256": "44282cb9524783bef2067d2f165ff3c6958753b0e6928b780423b89c0b763829",
-   "size": 295597
-  },
-  "Timezy": {
-   "name": "Timezy.zip",
-   "sha256": "f95876c2b0b4ab8fcd68d4cbe510ac34329bed16f708dcb9e89d51da4020fb71",
-   "size": 104037926
-  },
-  "Userzy": {
-   "name": "Userzy-Setup-0.3.0-x64.exe",
-   "sha256": "191909db22732c78b78b6a488c59712e0e30714af476416fe9d0766198998324",
-   "size": 123120839,
-   "parts": [
-    {
-     "name": "Userzy-Setup-x64.1.bin",
-     "sha256": "c4211cc523a571a12d93de6933c39ae85a814cd4fabdd36027263faa7d03ee31",
-     "size": 61560419
-    },
-    {
-     "name": "Userzy-Setup-x64.2.bin",
-     "sha256": "255e055026310b020a8fd5b32178400aec4b0c12eee5342828f327529b238d42",
-     "size": 61560420
-    }
-   ]
-  },
-  "Removezy": {
-   "name": "Removezy.zip",
-   "sha256": "abff768f8e12f70a8a4f5aa79cb735610e28420b0031f9fdb3160ac8c1b172f8",
-   "size": 46214656
   }
- },
- "grabzy": "v2.2.0",
- "loadzy": "v0.3.3",
- "calmzy": "v4.1.0",
- "devizy": "v1.3.0",
- "timezy": "v1.3.1",
- "userzy": "v0.3.0",
- "removezy": "v1.4.0"
+ }
 }
