@@ -1,14 +1,14 @@
 {
- "published": "2026-12-09 10:48 AM CT",
+ "published": "2026-12-09 8:56 PM CT",
  "testzy": "v0.11.0",
- "tabzy": "v4.27.0",
+ "tabzy": "v4.28.0",
  "restorzy": "v7.5.0",
  "helpzy": "v0.7.0",
  "files": {
   "Tabzy": {
    "name": "Tabzy-Setup-x64.exe",
-   "sha256": "b1df12337c943f03b21a11b8071e2b979cf0c59b0f3dff6960a6fde52a7e3901",
-   "size": 6705152
+   "sha256": "0da4cc16f275456284601aef86cb1a980b98114f9d1e1841ad64a3955a1f2235",
+   "size": 6693376
   },
   "Restorzy": {
    "name": "Restorzy-Setup.exe",
